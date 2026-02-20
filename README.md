@@ -11,6 +11,16 @@
 
 Anuga is a modern financial assistant app that combines **voice AI technology**, **sustainable development**, and **digital marketing tools** to help artisans and small businesses thrive in the digital economy. Built with React Native and Expo, it features Hindi language support and intuitive interfaces designed for the Indian market.
 
+## 📺 Demo Video
+
+<p align="center">
+  <a href="https://youtu.be/MwKFB5C8vbg">
+    <img src="https://img.youtube.com/vi/MwKFB5C8vbg/0.jpg" width="600">
+  </a>
+</p>
+
+*Click above to watch the full demo video*
+
 ## ✨ Key Features
 
 ### 🔐 **Secure Authentication System**
